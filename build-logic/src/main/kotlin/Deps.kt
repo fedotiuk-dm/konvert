@@ -22,7 +22,7 @@ val DependencyHandler.kotlinPoet get() = "com.squareup:kotlinpoet:${Versions.kot
 val DependencyHandler.kotlinPoetKsp get() = "com.squareup:kotlinpoet-ksp:${Versions.kotlinPoet}"
 
 object Versions {
-    const val kotlin = "2.4.21" // has to match build-logic/gradle.properties
+    const val kotlin = "2.5.0" // has to match build-logic/gradle.properties
     const val ksp = "2.3.14"
 
     /**
