@@ -6,6 +6,16 @@ plugins {
     signing
 }
 
+// The publishing plugin's internal validation classpath pins Bouncy Castle 1.80; override to the fixed release.
+configurations.configureEach {
+    resolutionStrategy.eachDependency {
+        if (requested.group == "org.bouncycastle") {
+            useVersion("1.87")
+            because("CVE-2026-8763, CVE-2026-13506, CVE-2026-3505, CVE-2026-5588")
+        }
+    }
+}
+
 group = "io.mcarle"
 version = System.getenv("RELEASE_VERSION") ?: "0.1.0-SNAPSHOT"
 

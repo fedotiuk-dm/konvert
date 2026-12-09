@@ -1,3 +1,8 @@
+pluginManagement {
+    // Not buildSrc: a second build named buildSrc in the boosting build tree collides with its own in the
+    // configuration cache (gradle/gradle#39346).
+    includeBuild("build-logic")
+}
 rootProject.name = "konvert"
 include("api")
 include("annotations")

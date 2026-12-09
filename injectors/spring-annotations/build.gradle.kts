@@ -4,5 +4,5 @@ plugins {
 }
 
 dependencies {
-    api("org.springframework:spring-context:7.0.4")
+    api("org.springframework:spring-context:7.1.0")
 }
